@@ -4,7 +4,7 @@ A todo app built with Flutter, in clean architecture. One codebase, running on i
 
 **[Live demo](https://mahmoud38927.github.io/flutter-clean-architecture-todo/)**
 
-![The task list](docs/screenshot.jpg)
+![The task list](docs/screenshot.png)
 
 ---
 
